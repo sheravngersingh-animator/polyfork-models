@@ -21,3 +21,13 @@ Some sandboxes (for example the claude.ai code-execution sandbox) can reach GitH
 
 Models: https://polyfork.dev
 Catalog API: https://polyfork.dev/api
+
+## Additions (18 Dec 2026)
+
+4,051 new models added: 358 new Polyfork (root, CC BY 4.0, attribution
+Polyfork / Lucas Martinic) plus CC0 libraries in folders — kenney/ (1,229),
+kaykit/ (504), kkyqr/ (838), gobkit/ (453), quaternius/ (423, shared
+textures in quaternius/textures/), avramania/ (207), mint/ (39).
+Each folder has LICENSE.txt. MANIFEST.json lists every model with source,
+license, quality_tier and best_use. Contact sheets: contact-sheets/.
+Shuriken Studio models are not included (license forbids redistribution).
