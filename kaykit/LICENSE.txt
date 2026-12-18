@@ -1,0 +1,15 @@
+KayKit game assets by Kay Lousberg - CC0 1.0 Universal (public domain)
+Author: Kay Lousberg (KayKit) - https://kaylousberg.com / https://github.com/KayKit-Game-Assets
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Attribution not required; credit appreciated.
+
+Packs:
+- KayKit-Halloween-Bits-1.0: https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0
+- KayKit-Dungeon-Remastered-1.0: https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0
+- KayKit-Furniture-Bits-1.0: https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0
+- KayKit-City-Builder-Bits-1.0: https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0
+- KayKit-Restaurant-Bits-1.0: https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0
+
+Note: GLB files here have their original external texture image bytes embedded
+losslessly (unchanged bytes) so each .glb is self-contained. Untouched originals
+are in originals/<pack>/.

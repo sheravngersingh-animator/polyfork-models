@@ -1,0 +1,20 @@
+Kenney game assets - CC0 1.0 Universal (public domain)
+Author: Kenney (KenneyNL) - https://kenney.nl
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Attribution not required; credit appreciated.
+
+Packs:
+- graveyard-kit: https://kenney.nl/assets/graveyard-kit
+- fantasy-town-kit: https://kenney.nl/assets/fantasy-town-kit
+- city-kit-suburban: https://kenney.nl/assets/city-kit-suburban
+- city-kit-commercial: https://kenney.nl/assets/city-kit-commercial
+- city-kit-roads: https://kenney.nl/assets/city-kit-roads
+- furniture-kit: https://kenney.nl/assets/furniture-kit
+- castle-kit: https://kenney.nl/assets/castle-kit
+- nature-kit: https://kenney.nl/assets/nature-kit
+- food-kit: https://kenney.nl/assets/food-kit
+- car-kit: https://kenney.nl/assets/car-kit
+
+Note: GLB files here have their original external texture image bytes embedded
+losslessly (unchanged bytes) so each .glb is self-contained. Untouched originals
+are in originals/<pack>/.
