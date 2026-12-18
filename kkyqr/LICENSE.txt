@@ -1,0 +1,9 @@
+kkyqr low-poly model kits
+License: Creative Commons Zero (CC0) - public domain dedication
+Author: Kayque Rotondo (kkyqr / kayquer)
+Source repositories:
+- https://github.com/kayquer/kit-cidade-lowpoly
+- https://github.com/kayquer/kit-predios-brasil-lowpoly
+- https://github.com/kayquer/kit-props-brasil-lowpoly
+- https://github.com/kayquer/kit-fauna-ameacada-lowpoly
+No attribution required; credit appreciated.

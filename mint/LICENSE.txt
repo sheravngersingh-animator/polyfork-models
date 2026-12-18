@@ -1,0 +1,5 @@
+Author: Mint (mint.gg)
+License: CC0 1.0 Universal (public domain), free for commercial use, no attribution, no sign-up
+Source: https://mint.gg/free-3d-models/ (per-model pages https://mint.gg/free-3d-models/<slug>, downloads https://mint.gg/free-3d-models/download/<slug>)
+Selection: low-poly models with <=8000 triangles only (verified from each GLB).
+Note: 13 models originally used EXT_texture_webp; staged copies convert that texture to PNG losslessly (exact decoded pixels, same size/mode, no colour change) and remove EXT_texture_webp, for loaders without WebP support. All other staged files are byte-identical copies. Untouched originals in originals/.

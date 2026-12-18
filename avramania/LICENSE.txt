@@ -1,0 +1,6 @@
+Author: Avramania (contact@avramania.com, https://www.avramania.com/)
+License: CC0 1.0 Universal (public domain)
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Source: https://avramania.itch.io/free-collection (Free Low-Poly Medieval Collection, 207 models)
+Author request (not a licence condition): do not re-upload the collection as-is; link the store page instead.
+Staged .glb files are byte-identical copies of the originals (palette texture already embedded). Untouched originals in originals/.
